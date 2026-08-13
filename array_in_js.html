@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Methods</title>
+
+    <script>
+        let a = [6, 7, 8];
+        let b = [9, 10, 11];
+        let c = [1, 2, 3, 4, 5];
+        document.write( "a:" + a +  "<br>");
+        document.write("b:" + b +  "<br>");
+        document.write("c:" + c +  "<br>");
+
+        let l = c.push(6);
+        document.write("Push: " + l + "<br>");
+
+        let p = c.pop();
+        document.write("Pop: " + p + "<br>");
+
+        let ab = a.concat(b);
+        document.write("Concat: " + ab + "<br>");
+
+        document.write("Length of a: " + a.length + "<br>");
+
+        c.shift();
+        c.unshift(1);
+        document.write("After Shift & Unshift: " + c + "<br>");
+
+        c.splice(2, 2);
+        document.write("After Splice: " + c + "<br>");
+
+        let d = c.slice(1, 3);
+        document.write("Slice: " + d);
+    </script>
+</head>
+
+<body>
+</body>
+</html>
