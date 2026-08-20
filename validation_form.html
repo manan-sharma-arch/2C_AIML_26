@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validation in js(registeration form)</title>
+<script>
+    function validate(){
+
+        var n = document.registration.name.value;
+        var email = document.registration.email.value;
+        var pass = document.registration.pass.value;
+        var repass = document.registration.repass.value;
+        var num = document.registration.num.value;
+
+        if(n == ""){
+            alert("fill your name");
+            return false;
+        }
+
+        if(num.length != 10){
+            alert("fill your mobile no");
+            return false;
+        }
+
+        if(pass == ""){
+            alert("enter password");
+            return false;
+        }
+
+        if(pass != repass){
+            alert("re-enter your password correctly");
+            return false;
+        }
+        // let a=indexof("@");
+        // let b=lastindexof(".");
+        if (email.indexOf("@") < 1 || email.lastIndexOf(".") > email.indexOf("@") > 2) {
+            alert("please enter correct mail");
+            return false;
+        }
+        // if(a-b>0){
+        //     alert("please enter correct mail");
+        //     return false;
+
+        // }
+        alert("registration done");
+        return true;
+    }
+</script>   
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form name="registration" onsubmit="return validate()">
+        Name:
+        <input type="text" name="name">
+        <br><br>
+        Email:
+        <input type="text" name="email">
+        <br><br>
+        Password:
+        <input type="password" name="pass">
+        <br><br>
+        Re-enter Password:
+        <input type="password" name="repass">
+        <br><br>
+        Mobile:
+        <input type="text" name="num">
+        <br><br>
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
