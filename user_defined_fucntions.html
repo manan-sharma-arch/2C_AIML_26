@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>user defined function</title>
+    <script>
+//creating function method 1
+        let student=new Object();
+            student.name="manan";
+            student.id="107";
+            student.city="gzb";
+            student.learning=function()
+            {
+                console.log("learning webd");
+            }
+            console.log(student.name);
+            student.learning();
+            //student.subject=["webd","dsa","oops"];
+        // let student={name:"manan",
+        //             id:"3045",
+        //             city:"ghaziabad",
+        //             learning: function()
+        //                 {
+        //                     console.log("tech sub")
+        //                 }
+        //             }
+        //             student.pincode=201009;
+        //             student.yoga=function(){
+        //             }
+//creaitng object with method 2
+//function constructor 
+        function bacha(ud,name,city)
+        {
+            this.id=id;
+            this.name=name;
+            this.city=city;
+        }          
+        let s1= new bacha(101,"vikas","ghaziabad");
+        let s2= new bacha(101,"vibek","modinagar");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
