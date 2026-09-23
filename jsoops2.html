@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question 2</title>
+    <script>
+        class bankAccount{
+            static bankName="abes national bank";
+            constructor(accountNo,accountholder,balance ){
+                this.accountNo=accountNo;
+                this.accountholder=accountholder;
+                this.balance=balance;
+            }
+            displayInfo(){
+                console.log("account holder:",this.accountholder);
+                console.log("account no:",this.accountNo);
+                console.log("balance:",this.balance);
+            }
+            deposit(amount){
+                this.balance=amount;
+                console.log(`deposited ${amount}.New balance:${this.balance}`);
+            }
+            withdraw(amount){
+                if(amount<=this.balance){
+                    this.balance-=amount;
+                    console.log(`withdrew ${amount}.New balamce: ${this.balance}`);
+                }else{
+                    console.log("insufficient funds");
+                }
+            }
+        }
+        let account1=new bankAccount("201210290192012","manan sharma","30234");
+        account1.displayInfo();
+        account1.deposit(100000);
+        account1.withdraw(40000);
+        
+
+
+
+
+    </script>
+</head>
+<body>
+    <h3>hiii</h3>
+</body>
+</html>
