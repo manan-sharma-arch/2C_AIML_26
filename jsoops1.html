@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question practice</title>
+    <script>
+        class Student{
+            static count=0;
+            constructor(rollNo,name,marks){
+                this.rollNo=rollNo;
+                this.name=name;
+                this.marks=marks;
+                Student.count++;
+            }
+            display_result(){
+                console.log("roll no", this.rollNo);
+                console.log("name:", this.name);
+                console.log("marks:", this.marks);
+                if (this.marks>=33){
+                    console.log("pass");
+                }
+                else{
+                    console.log("fail");
+                }
+            }
+            static displayTotal() {
+                console.log("Total Students:", Student.count);
+            }
+        }
+        let s1 = new Student(1, "Manan", 75);
+        let s2 = new Student(2, "nitin", 20);
+        let s3 = new Student(3, "mukeem", 87);
+
+        s1.display_result();
+        s2.display_result();
+        s3.display_result();
+        Student.displayTotal();
+
+
+
+
+
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
